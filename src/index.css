@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --color-navy: #0b1f33;
+  --color-navy-2: #123049;
+  --color-ink: #122033;
+  --color-muted: #5b6b7c;
+  --color-line: #d7dee6;
+  --color-paper: #f4f7fa;
+  --color-card: #ffffff;
+  --color-teal: #0f766e;
+  --color-teal-soft: #ccfbf1;
+  --color-amber: #b45309;
+  --color-amber-soft: #fef3c7;
+  --color-lock: #92400e;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-feature-settings: "tnum" 1;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+a {
+  color: inherit;
+}
