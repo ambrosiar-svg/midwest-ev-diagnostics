@@ -12,7 +12,7 @@
       "version": "1.1",
       "status": "LOCKED (Ryan via FRIDAY, 2026-12-25 9:26 PM ET)",
       "total_points": 100,
-      "source_file": "/workspace/30-day-ev-launch/directory/RUBRIC.md",
+      "source_file": "RUBRIC.md",
       "categories": [
         {
           "key": "hv_ev_readiness",
@@ -400,7 +400,7 @@
               "status": "NEEDS VERIFICATION",
               "evidence_urls": [],
               "source_type": "none",
-              "note": "Not re-verified live on Dec 25, 2026 (CARFAX returned HTTP 403 to curl). Local SEO Engine audit (/workspace/shared/outputs/2026-12-25-ev-euro-diag-home-turf-audit.md) reports CARFAX 4.9 / 81 verified reviews via WebFetch. Left at 0 until re-checked live."
+              "note": "Not re-verified live on Dec 25, 2026 (CARFAX returned HTTP 403 to curl). Local SEO Engine audit reports CARFAX 4.9 / 81 verified reviews via WebFetch. Left at 0 until re-checked live."
             },
             "e2_diagnostic_review_mentions": {
               "points": 0,
@@ -446,12 +446,7 @@
         "https://www.ambrosiasautomotive.com/ev-hybrid-repair-toledo/ (HTTP 200, checked 2026-12-25 ~00:22 ET)",
         "https://www.ambrosiasautomotive.com/european-car-repair-toledo/ (HTTP 200, checked 2026-12-25 ~00:22 ET)",
         "https://www.ambrosiasautomotive.com/car-diagnostics-toledo/ (HTTP 200, checked 2026-12-25 ~00:22 ET)",
-        "https://www.ambrosiasautomotive.com/ (HTTP 200, checked 2026-12-25 ~00:22 ET)",
-        "/workspace/shared/context/01-people-and-shop.md",
-        "/workspace/shared/context/ambrosia-review-link.md",
-        "/workspace/shared/outputs/2026-12-25-ev-euro-diag-home-turf-audit.md",
-        "/workspace/shared/outputs/listings-push-2026-09-27-local-seo/02-warranty-drafts-exact-wording.md",
-        "/workspace/shared/outputs/midwest-ev-directory-bot-spec-2026-12-25.md"
+        "https://www.ambrosiasautomotive.com/ (HTTP 200, checked 2026-12-25 ~00:22 ET)"
       ],
       "notes": "POLICY LOCK: Greater Toledo (Toledo, Sylvania, Perrysburg, Maumee) #1 is permanently locked to Ambrosia's Automotive. Never sold, discounted, or unlocked to a competitor. Rank #1 is by policy, not by score. Score 43/100 (rubric v1.1; was 39/100 under v1.0) reflects only publicly evidenced signals; open gaps are NEEDS VERIFICATION, not negative findings. Do not use Gemini plan claims '25+ certifications' or '24-month/24,000-mile warranty' (both contradicted by fleet audit). Directory Desk never edits ambrosiasautomotive.com, GBP, or socials.",
       "last_verified_date": "2026-12-25"
